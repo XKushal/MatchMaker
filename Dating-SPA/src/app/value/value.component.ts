@@ -1,7 +1,9 @@
-import { Component, OnInit } from '@angular/core';
+import { ChangeDetectionStrategy, Component, OnInit } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 
 @Component({
+  standalone: false,
+  changeDetection: ChangeDetectionStrategy.Default,
 	selector: 'app-value',
 	templateUrl: './value.component.html',
 	styleUrls: [ './value.component.css' ]
